@@ -1,6 +1,6 @@
 {
-  "last_updated": "29 Nov 2026, 02:30:24 AM BST",
-  "last_updated_iso": "2026-11-28T20:30:24.982Z",
+  "last_updated": "29 Nov 2026, 02:40:17 AM BST",
+  "last_updated_iso": "2026-11-28T20:40:17.181Z",
   "total_events": 89,
   "live_match": 13,
   "events": [
@@ -939,7 +939,7 @@
       "time": "4:00 PM",
       "league": "Cricket | Men's Asia Cup Rising Stars (Final)",
       "team1": "Sri Lanka A",
-      "team2": "TBC",
+      "team2": "Pakistan A",
       "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
       "logo2": "",
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
@@ -1522,7 +1522,7 @@
       "id": "3327",
       "date": "29/11/2026",
       "time": "2:15 PM",
-      "league": "Cricket | T20I",
+      "league": "Cricket | T20 International",
       "team1": "Australia",
       "team2": "England",
       "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
