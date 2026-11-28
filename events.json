@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 01:00:28 AM BST",
-  "last_updated_iso": "2026-11-28T19:00:28.988Z",
+  "last_updated": "29 Nov 2026, 01:10:20 AM BST",
+  "last_updated_iso": "2026-11-28T19:10:20.097Z",
   "total_events": 98,
-  "live_match": 10,
+  "live_match": 11,
   "events": [
     {
       "id": "3123",
@@ -646,6 +646,36 @@
       "status": "LIVE"
     },
     {
+      "id": "3293",
+      "date": "29/11/2026",
+      "time": "1:30 AM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Osnabrück",
+      "team2": "Hannover Regents",
+      "logo1": "https://img.sofascore.com/api/v1/team/2581/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2541/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel23.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel23/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-23.flv?auth_key=3000001795890332-0-0-0ba2e2983310d51aaa78599bd9ed599c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-23/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3306",
       "date": "29/11/2026",
       "time": "12:00 AM",
@@ -955,21 +985,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2569/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2600/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v2/Competitions/light/25",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3293",
-      "date": "29/11/2026",
-      "time": "1:30 AM",
-      "league": "Football | Bundesliga 2",
-      "team1": "Osnabrück",
-      "team2": "Hannover Regents",
-      "logo1": "https://img.sofascore.com/api/v1/team/2581/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2541/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
       "isHot": false,
       "visibility": "public",
       "streams": [],
