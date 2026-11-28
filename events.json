@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 03:10:17 AM BST",
-  "last_updated_iso": "2026-11-28T21:10:17.983Z",
+  "last_updated": "29 Nov 2026, 03:20:20 AM BST",
+  "last_updated_iso": "2026-11-28T21:20:20.517Z",
   "total_events": 89,
-  "live_match": 13,
+  "live_match": 18,
   "events": [
     {
       "id": "3123",
@@ -175,6 +175,110 @@
           "name": "sonyliv - kan",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2711/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795860896~acl=/*~id=38382230998765291970176061202927~hmac=07e39a0b5fd2c3773e0616253f26251662be395bc1a52a28206c7378b2704cf9",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3275",
+      "date": "29/11/2026",
+      "time": "5:00 AM",
+      "league": "Football | Liga Profesional (Argentina)",
+      "team1": "Velez Sarsfield",
+      "team2": "Independiente",
+      "logo1": "https://img.sofascore.com/api/v1/team/3208/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3209/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001795897541-0-0-f61a22d5123aa69ff61371e03721c23c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3276",
+      "date": "29/11/2026",
+      "time": "7:00 AM",
+      "league": "Football | Liga Profesional (Argentina)",
+      "team1": "Instituto Cordoba",
+      "team2": "River Plate",
+      "logo1": "https://img.sofascore.com/api/v1/team/4937/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3211/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel80.flv?wsSecret=1a918051050ff1002e24720f9575a206&wsABSTime=1795940656",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel80/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-13.flv?auth_key=3000001795897295-0-0-da8d724a7fb23da1f30876b3ac63b9ba",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3277",
+      "date": "29/11/2026",
+      "time": "6:00 AM",
+      "league": "Football | Brasileirão Série A",
+      "team1": "Botafogo",
+      "team2": "Bahia",
+      "logo1": "https://img.sofascore.com/api/v1/team/1958/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/1955/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:21.png/v11/Competitions/light/113",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "PREMIERE BR - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel10.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel10/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-10.flv?auth_key=3000001795897173-0-0-b6cbc3120460142b034d0bc6b653ea57",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-10/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -934,6 +1038,59 @@
       "status": "LIVE"
     },
     {
+      "id": "3321",
+      "date": "29/11/2026",
+      "time": "5:30 AM",
+      "league": "Football | MLS",
+      "team1": "Cincinnati",
+      "team2": "Nashville SC",
+      "logo1": "https://img.sofascore.com/api/v1/team/215167/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/337612/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:18.png/v2/Competitions/light/104",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-22.flv?auth_key=3000001795897248-0-0-16bd8475e599c4299451b8b4c3f726df",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3325",
+      "date": "29/11/2026",
+      "time": "7:00 AM",
+      "league": "Cricket | Women's Big Bash League",
+      "team1": "Brisbane Heat Women",
+      "team2": "Perth Scorchers Women",
+      "logo1": "https://img.sofascore.com/api/v1/team/274884/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/274890/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "WILLOW Sports - aq",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3141",
       "date": "29/11/2026",
       "time": "4:00 PM",
@@ -943,51 +1100,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
       "logo2": "",
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3275",
-      "date": "29/11/2026",
-      "time": "5:00 AM",
-      "league": "Football | Liga Profesional (Argentina)",
-      "team1": "Velez Sarsfield",
-      "team2": "Independiente",
-      "logo1": "https://img.sofascore.com/api/v1/team/3208/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3209/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3276",
-      "date": "29/11/2026",
-      "time": "7:00 AM",
-      "league": "Football | Liga Profesional (Argentina)",
-      "team1": "Instituto Cordoba",
-      "team2": "River Plate",
-      "logo1": "https://img.sofascore.com/api/v1/team/4937/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/3211/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/155/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3277",
-      "date": "29/11/2026",
-      "time": "6:00 AM",
-      "league": "Football | Brasileirão Série A",
-      "team1": "Botafogo",
-      "team2": "Bahia",
-      "logo1": "https://img.sofascore.com/api/v1/team/1958/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/1955/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:21.png/v11/Competitions/light/113",
       "isHot": false,
       "visibility": "public",
       "streams": [],
@@ -1444,21 +1556,6 @@
       "status": "ENDED"
     },
     {
-      "id": "3321",
-      "date": "29/11/2026",
-      "time": "5:30 AM",
-      "league": "Football | MLS",
-      "team1": "Cincinnati",
-      "team2": "Nashville SC",
-      "logo1": "https://img.sofascore.com/api/v1/team/215167/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/337612/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:18.png/v2/Competitions/light/104",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
       "id": "3322",
       "date": "29/11/2026",
       "time": "7:30 AM",
@@ -1483,21 +1580,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/22007/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2512/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:18.png/v2/Competitions/light/104",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3325",
-      "date": "29/11/2026",
-      "time": "7:00 AM",
-      "league": "Cricket | Women's Big Bash League",
-      "team1": "Brisbane Heat Women",
-      "team2": "Perth Scorchers Women",
-      "logo1": "https://img.sofascore.com/api/v1/team/274884/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/274890/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
