@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 03:10:16 PM BST",
-  "last_updated_iso": "2026-11-29T09:10:16.349Z",
+  "last_updated": "29 Nov 2026, 03:20:17 PM BST",
+  "last_updated_iso": "2026-11-29T09:20:17.160Z",
   "total_events": 68,
-  "live_match": 2,
+  "live_match": 3,
   "events": [
     {
       "id": "3123",
@@ -231,6 +231,43 @@
       "status": "LIVE"
     },
     {
+      "id": "3141",
+      "date": "29/11/2026",
+      "time": "4:00 PM",
+      "league": "Cricket | Men's Asia Cup Rising Stars (Final)",
+      "team1": "Sri Lanka A",
+      "team2": "Pakistan A",
+      "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
+      "logo2": "",
+      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "SONY SPORTS TEN 1 HD",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/12.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "TEN CRICKET hd",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/19.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "t sports hd",
+          "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3327",
       "date": "29/11/2026",
       "time": "2:15 PM",
@@ -287,21 +324,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3141",
-      "date": "29/11/2026",
-      "time": "4:00 PM",
-      "league": "Cricket | Men's Asia Cup Rising Stars (Final)",
-      "team1": "Sri Lanka A",
-      "team2": "Pakistan A",
-      "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
-      "logo2": "",
-      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3278",
