@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 03:40:15 PM BST",
-  "last_updated_iso": "2026-11-29T09:40:15.470Z",
+  "last_updated": "29 Nov 2026, 03:50:17 PM BST",
+  "last_updated_iso": "2026-11-29T09:50:17.633Z",
   "total_events": 68,
-  "live_match": 3,
+  "live_match": 4,
   "events": [
     {
       "id": "3123",
@@ -238,7 +238,7 @@
       "team1": "Sri Lanka A",
       "team2": "Pakistan A",
       "logo1": "https://img.sofascore.com/api/v1/team/187756/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/187754/image",
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn2rCtrI68Agu71aIWID9YxzlqXN-3c88k4cwPQQhwEA&s=10",
       "isHot": false,
       "visibility": "public",
@@ -260,6 +260,55 @@
         {
           "name": "t sports hd",
           "url": "http://live.ftpbdlive.com:8080/live/FTPBD-LIVETV/FTPBD-2026/11.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - eng",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119931/cricodi_2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/djwe6cwk1a/out/v1/b0b35ef9835b4a27a6139d9ff1e767ab/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "cbcc2465ade5919a6cbefaf47da4007f:1ca03cfc98b6f57369be83fa93a47906"
+        },
+        {
+          "name": "sonyliv - hin",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119921/cricodi_2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - tam",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119951/cricodi_2911/TAM/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - tel",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119941/cricodi_2911/TEL/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "sonyliv - kan",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
@@ -319,6 +368,43 @@
           "name": "Tapmad - Aq",
           "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
           "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3328",
+      "date": "29/11/2026",
+      "time": "4:00 PM",
+      "league": "Cricket | ILT20 2026",
+      "team1": "Abu Dhabi Knight Riders",
+      "team2": "Sharjah Warriorz",
+      "logo1": "https://cricketvectors.akamaized.net/Teams/M3.png",
+      "logo2": "https://cricketvectors.akamaized.net/Teams/M7.png",
+      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/xnbxqhbwxy/out/v1/645c17084c7641e5be28111ba80d63c3/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "8a3760700764c7ec2b666fe60d9e1afa:4a8304da04c679d8e7ce96d85c92fa8f"
+        },
+        {
+          "name": "UNITE8 HIN HD",
+          "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -770,21 +856,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3052/image",
       "logo2": "https://img.sofascore.com/api/v1/team/55603/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3328",
-      "date": "29/11/2026",
-      "time": "4:00 PM",
-      "league": "Cricket | ILT20 2026",
-      "team1": "Abu Dhabi Knight Riders",
-      "team2": "Sharjah Warriorz",
-      "logo1": "https://cricketvectors.akamaized.net/Teams/M3.png",
-      "logo2": "https://cricketvectors.akamaized.net/Teams/M7.png",
-      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
       "isHot": false,
       "visibility": "public",
       "streams": [],
