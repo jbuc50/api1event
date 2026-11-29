@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 09:20:19 PM BST",
-  "last_updated_iso": "2026-11-29T15:20:19.305Z",
+  "last_updated": "29 Nov 2026, 09:30:22 PM BST",
+  "last_updated_iso": "2026-11-29T15:30:22.020Z",
   "total_events": 241,
-  "live_match": 15,
+  "live_match": 16,
   "events": [
     {
       "id": "3123",
@@ -1028,6 +1028,43 @@
       "status": "LIVE"
     },
     {
+      "id": "3305",
+      "date": "29/11/2026",
+      "time": "9:45 PM",
+      "league": "Football | Eredivisie",
+      "team1": "PEC Zwolle",
+      "team2": "AZ Alkmaar",
+      "logo1": "https://img.sofascore.com/api/v1/team/2971/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2950/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "NOVA2 SPORTS FHD",
+          "url": "https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001795962262-0-0-8f3bb939f12c0be26cdda76c895969bd",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3310",
       "date": "29/11/2026",
       "time": "9:15 PM",
@@ -1109,6 +1146,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "f836853d8eac19446ed9535f5fc568b1:b3bc5ef00602b29abac7e482d3d9fbf3"
+        },
+        {
+          "name": "Tapmad - Aq",
+          "url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8",
+          "referer": "https://www.tapmad.com/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -1286,21 +1330,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2702/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2729/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3305",
-      "date": "29/11/2026",
-      "time": "9:45 PM",
-      "league": "Football | Eredivisie",
-      "team1": "PEC Zwolle",
-      "team2": "AZ Alkmaar",
-      "logo1": "https://img.sofascore.com/api/v1/team/2971/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2950/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
       "isHot": false,
       "visibility": "public",
       "streams": [],
