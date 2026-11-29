@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 05:20:17 PM BST",
-  "last_updated_iso": "2026-11-29T11:20:17.970Z",
+  "last_updated": "29 Nov 2026, 05:30:23 PM BST",
+  "last_updated_iso": "2026-11-29T11:30:23.943Z",
   "total_events": 255,
-  "live_match": 6,
+  "live_match": 8,
   "events": [
     {
       "id": "3123",
@@ -317,6 +317,85 @@
       "status": "LIVE"
     },
     {
+      "id": "3298",
+      "date": "29/11/2026",
+      "time": "5:30 PM",
+      "league": "Football | Serie A",
+      "team1": "Udinese",
+      "team2": "Fiorentina",
+      "logo1": "https://img.sofascore.com/api/v1/team/2695/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2693/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "beIN SPORTS - AQ",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "Sport CZ - AQ",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel5.flv?wsSecret=f6cc794636253beb9979819593283bd6&wsABSTime=1795991155",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel5/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001795947960-0-0-773f4f69bd0f73e7c79a2549d03bc020",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-5.flv?auth_key=3000001795947961-0-0-95ea0d8e5b522a3316e5a9d82d543c9c",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1795946529-0-0-c38011ff6f8fba98dd44cda85967b44d",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://pull.niues.live/live/stream-9912102_lhd.m3u8?auth_key=1795934049-0-0-29d4a15c7364ac58861bc9c6ee8545d8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel2.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3302",
       "date": "29/11/2026",
       "time": "5:15 PM",
@@ -479,6 +558,64 @@
           "name": "UNITE8 HIN HD",
           "url": "http://103.205.132.29:8081/Unite8-sports-1/index.m3u8",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3370",
+      "date": "29/11/2026",
+      "time": "5:30 PM",
+      "league": "Football | Indian Super League",
+      "team1": "Goa",
+      "team2": "Kerala Blasters",
+      "logo1": "https://img.sofascore.com/api/v1/team/174594/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/174598/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "SONYLIv - AQ",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/fra-nitro/live/clients/dash/enc/b6atptumaf/out/v1/e91e7f7f4a2b4982815102cc182e2801/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "46cb20d99599065c0da8a3b5c348fd70:4bf6a8b32a21aa8b5904178aeafd9dee"
+        },
+        {
+          "name": "SONYLIV ENG - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120299/Footlive2911/ENG/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SONYLIV HIN - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120306/Footlive2911/HIN/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "SONYLIV - AQ",
+          "url": "https://sonyeventsglobal.akamaized.net/hls/live/2120303/Footlive2911/MAL/std_lrh-800300010.m3u8?hdnea=exp=1795991454~acl=/*~id=70975463095762647375608227748300~hmac=943fb39b6a69ecc04be540c845dde87b21f95359a94f423029a3ca244a406337",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://live1.quickscoreboardz.com/live/channel31.flv?wsSecret=3a22bf421f1cddb008d7341810a35e83&wsABSTime=1795990858",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel31/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "low quality",
+          "url": "http://193.47.62.41/hls/D222AAAA.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -690,21 +827,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2591/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2532/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3298",
-      "date": "29/11/2026",
-      "time": "5:30 PM",
-      "league": "Football | Serie A",
-      "team1": "Udinese",
-      "team2": "Fiorentina",
-      "logo1": "https://img.sofascore.com/api/v1/team/2695/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2693/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
@@ -1365,21 +1487,6 @@
       "logo1": "https://cricketvectors.akamaized.net/Teams/M3.png",
       "logo2": "https://cricketvectors.akamaized.net/Teams/M6.png",
       "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3370",
-      "date": "29/11/2026",
-      "time": "5:30 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Goa",
-      "team2": "Kerala Blasters",
-      "logo1": "https://img.sofascore.com/api/v1/team/174594/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/174598/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
