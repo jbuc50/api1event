@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 06:00:27 PM BST",
-  "last_updated_iso": "2026-11-29T12:00:27.101Z",
+  "last_updated": "29 Nov 2026, 06:10:20 PM BST",
+  "last_updated_iso": "2026-11-29T12:10:20.814Z",
   "total_events": 255,
-  "live_match": 12,
+  "live_match": 14,
   "events": [
     {
       "id": "3123",
@@ -412,6 +412,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "hd quality",
+          "url": "https://www.rtmpcdn.com/live/migu1.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
@@ -507,6 +514,36 @@
           "name": "Server - 2",
           "url": "https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001795951265-0-0-886d8a6ff802b35d022e5b844a004098",
           "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3296",
+      "date": "29/11/2026",
+      "time": "6:30 PM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Magdeburg",
+      "team2": "Energie Cottbus",
+      "logo1": "https://img.sofascore.com/api/v1/team/2591/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2532/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel22.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel22/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-22.flv?auth_key=3000001795951286-0-0-2157c9f95c9508e60caeb64e3e2836c8",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-22/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -623,6 +660,36 @@
           "name": "Server - 3",
           "url": "http://193.47.62.41/hls/D222.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3309",
+      "date": "29/11/2026",
+      "time": "7:00 PM",
+      "league": "Football | LaLiga",
+      "team1": "Valencia",
+      "team2": "Osasuna",
+      "logo1": "https://img.sofascore.com/api/v1/team/2828/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2820/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-19.flv?auth_key=3000001795951607-0-0-49f66b290ad58a9479cf73f58ced70a3",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -955,21 +1022,6 @@
       "status": "ENDED"
     },
     {
-      "id": "3296",
-      "date": "29/11/2026",
-      "time": "6:30 PM",
-      "league": "Football | Bundesliga 2",
-      "team1": "Magdeburg",
-      "team2": "Energie Cottbus",
-      "logo1": "https://img.sofascore.com/api/v1/team/2591/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2532/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
       "id": "3299",
       "date": "29/11/2026",
       "time": "8:00 PM",
@@ -1039,21 +1091,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2971/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2950/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3309",
-      "date": "29/11/2026",
-      "time": "7:00 PM",
-      "league": "Football | LaLiga",
-      "team1": "Valencia",
-      "team2": "Osasuna",
-      "logo1": "https://img.sofascore.com/api/v1/team/2828/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2820/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:2.png/v7/Competitions/light/11",
       "isHot": false,
       "visibility": "public",
       "streams": [],
