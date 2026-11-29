@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 04:50:16 PM BST",
-  "last_updated_iso": "2026-11-29T10:50:16.390Z",
+  "last_updated": "29 Nov 2026, 05:00:25 PM BST",
+  "last_updated_iso": "2026-11-29T11:00:25.817Z",
   "total_events": 255,
-  "live_match": 5,
+  "live_match": 6,
   "events": [
     {
       "id": "3123",
@@ -310,6 +310,43 @@
           "name": "sonyliv - kan",
           "url": "https://sonyeventsglobal.akamaized.net/hls/live/2119782/cricodi_2911/KAN/std_lrh-800300010.m3u8?hdnea=exp=1795987795~acl=/*~id=60373579191214917437210453814297~hmac=3c3ed406ad583fca0c1adef5b29db7f50ac38c54e7b3c3fd77fd4f44de197e6b",
           "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3302",
+      "date": "29/11/2026",
+      "time": "5:15 PM",
+      "league": "Football | Eredivisie",
+      "team1": "ADO Den Haag",
+      "team2": "Utrecht",
+      "logo1": "https://img.sofascore.com/api/v1/team/2966/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2948/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001795947571-0-0-41c1a375081bbf257a54c944a3dd22c4",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/D222.m3u8",
+          "referer": "http://www.fawanews.sc/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
@@ -698,21 +735,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2702/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2729/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3302",
-      "date": "29/11/2026",
-      "time": "5:15 PM",
-      "league": "Football | Eredivisie",
-      "team1": "ADO Den Haag",
-      "team2": "Utrecht",
-      "logo1": "https://img.sofascore.com/api/v1/team/2966/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2948/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:7.png/v2/Competitions/light/57",
       "isHot": false,
       "visibility": "public",
       "streams": [],
