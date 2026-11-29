@@ -1,8 +1,8 @@
 {
-  "last_updated": "29 Nov 2026, 05:50:18 PM BST",
-  "last_updated_iso": "2026-11-29T11:50:18.034Z",
+  "last_updated": "29 Nov 2026, 06:00:27 PM BST",
+  "last_updated_iso": "2026-11-29T12:00:27.101Z",
   "total_events": 255,
-  "live_match": 10,
+  "live_match": 12,
   "events": [
     {
       "id": "3123",
@@ -454,6 +454,66 @@
       "status": "LIVE"
     },
     {
+      "id": "3294",
+      "date": "29/11/2026",
+      "time": "6:30 PM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Furth",
+      "team2": "Arminia",
+      "logo1": "https://img.sofascore.com/api/v1/team/2551/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2540/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel20.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-20.flv?auth_key=3000001795951332-0-0-9c0f8fc23617c4a72ee05d16d11367bb",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-20/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3295",
+      "date": "29/11/2026",
+      "time": "6:30 PM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Braunschweig",
+      "team2": "Wolfsburg",
+      "logo1": "https://img.sofascore.com/api/v1/team/2557/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2524/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel9.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-9.flv?auth_key=3000001795951265-0-0-886d8a6ff802b35d022e5b844a004098",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-9/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
       "id": "3298",
       "date": "29/11/2026",
       "time": "5:30 PM",
@@ -889,36 +949,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2569/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2600/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v2/Competitions/light/25",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3294",
-      "date": "29/11/2026",
-      "time": "6:30 PM",
-      "league": "Football | Bundesliga 2",
-      "team1": "Furth",
-      "team2": "Arminia",
-      "logo1": "https://img.sofascore.com/api/v1/team/2551/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2540/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3295",
-      "date": "29/11/2026",
-      "time": "6:30 PM",
-      "league": "Football | Bundesliga 2",
-      "team1": "Braunschweig",
-      "team2": "Wolfsburg",
-      "logo1": "https://img.sofascore.com/api/v1/team/2557/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/2524/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
       "isHot": false,
       "visibility": "public",
       "streams": [],
