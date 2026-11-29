@@ -1,12 +1,12 @@
 {
-  "last_updated": "29 Nov 2026, 01:50:19 PM BST",
-  "last_updated_iso": "2026-11-29T07:50:19.057Z",
-  "total_events": 70,
-  "live_match": 3,
+  "last_updated": "29 Nov 2026, 02:00:25 PM BST",
+  "last_updated_iso": "2026-11-29T08:00:25.726Z",
+  "total_events": 68,
+  "live_match": 2,
   "events": [
     {
       "id": "3123",
-      "date": "29/11/2026",
+      "date": "30/11/2026",
       "time": "4:00 AM",
       "league": "Cricket | ICC Test Championship",
       "team1": "New Zealand",
@@ -226,43 +226,6 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3326",
-      "date": "29/11/2026",
-      "time": "10:30 AM",
-      "league": "Cricket | Women's Big Bash League",
-      "team1": "Adelaide Strikers Women",
-      "team2": "Hobart Hurricanes Women",
-      "logo1": "https://img.sofascore.com/api/v1/team/274888/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/274885/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "WILLOW Sports - aq",
-          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/0bftapixow/out/v1/a435ed7a00f947deb4369b46d8f2fb70/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "290e09c837da78d5cd961978d390515c:b748836c71e6a4ca68ef5b5652db6247"
-        },
-        {
-          "name": "Tapmad - Aq",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8",
-          "referer": "https://www.tapmad.com/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "willow - aq",
-          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/dnyxellnjk/out/v1/1b2e2fbf0948472692d642af94382452/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "ed6cbc6d1dd568da22abe5ab4bb705b6:9719c35de9d4de1ae60044ffc8e04b92"
         }
       ],
       "status": "LIVE"
@@ -1229,21 +1192,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3054/image",
       "logo2": "https://img.sofascore.com/api/v1/team/3051/image",
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3367",
-      "date": "30/11/2026",
-      "time": "4:00 AM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "New Zealand",
-      "team2": "India",
-      "logo1": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187765/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
