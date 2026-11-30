@@ -1,7 +1,7 @@
 {
-  "last_updated": "30 Nov 2026, 07:20:18 PM BST",
-  "last_updated_iso": "2026-11-30T13:20:18.540Z",
-  "total_events": 202,
+  "last_updated": "30 Nov 2026, 07:30:21 PM BST",
+  "last_updated_iso": "2026-11-30T13:30:21.851Z",
+  "total_events": 201,
   "live_match": 6,
   "events": [
     {
@@ -831,21 +831,6 @@
       "logo1": "https://img.sofascore.com/api/v1/team/3006/image",
       "logo2": "https://img.sofascore.com/api/v1/team/49531/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/238/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
-      "id": "3398",
-      "date": "01/12/2026",
-      "time": "4:00 AM",
-      "league": "Cricket | ICC Test Championship",
-      "team1": "New Zealand",
-      "team2": "India",
-      "logo1": "https://img.sofascore.com/api/v1/team/187755/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/187765/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
