@@ -1,7 +1,7 @@
 {
-  "last_updated": "01 Dec 2026, 06:40:18 PM BST",
-  "last_updated_iso": "2026-12-01T12:40:18.716Z",
-  "total_events": 227,
+  "last_updated": "01 Dec 2026, 06:50:18 PM BST",
+  "last_updated_iso": "2026-12-01T12:50:18.268Z",
+  "total_events": 226,
   "live_match": 7,
   "events": [
     {
@@ -423,21 +423,6 @@
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3392",
-      "date": "01/12/2026",
-      "time": "7:20 PM",
-      "league": "Football | King's Cup",
-      "team1": "Al-Taawon",
-      "team2": "Al Wehda Mecca",
-      "logo1": "https://img.sofascore.com/api/v1/team/56021/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/267967/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v2/Competitions/light/5501",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3384",
