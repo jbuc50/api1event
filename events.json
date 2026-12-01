@@ -1,6 +1,6 @@
 {
-  "last_updated": "01 Dec 2026, 02:00:31 PM BST",
-  "last_updated_iso": "2026-12-01T08:00:31.676Z",
+  "last_updated": "01 Dec 2026, 02:10:17 PM BST",
+  "last_updated_iso": "2026-12-01T08:10:17.604Z",
   "total_events": 231,
   "live_match": 2,
   "events": [
@@ -102,6 +102,20 @@
           "referer": "https://www.tapmad.com/",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcmx4v563a/out/v1/3d4b73d572d14dd596bb4d7d9ea44505/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "bbd5e928e4789ed5f723c6e25608e244:5a8999448bd8113d4b59715dd1ae73a1"
         }
       ],
       "status": "LIVE"
