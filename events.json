@@ -1,8 +1,8 @@
 {
-  "last_updated": "04 Dec 2026, 11:10:18 PM BST",
-  "last_updated_iso": "2026-12-04T17:10:18.881Z",
-  "total_events": 216,
-  "live_match": 6,
+  "last_updated": "04 Dec 2026, 11:20:21 PM BST",
+  "last_updated_iso": "2026-12-04T17:20:21.933Z",
+  "total_events": 242,
+  "live_match": 7,
   "events": [
     {
       "id": "3504",
@@ -135,143 +135,6 @@
       "status": "LIVE"
     },
     {
-      "id": "3721",
-      "date": "04/12/2026",
-      "time": "9:00 PM",
-      "league": "Football | U17 World Championship",
-      "team1": "Serbia U17",
-      "team2": "France U17",
-      "logo1": "https://img.sofascore.com/api/v1/team/6355/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/4481/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/279/image",
-      "isHot": false,
-      "visibility": "unpublic",
-      "streams": [
-        {
-          "name": "TSN SPORTS FHD",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "385ceb9714b75e0cef61254f80b31002:18dce92a2891fee68d21ede5173230f8"
-        },
-        {
-          "name": "FOX SPORTS FHD",
-          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": "09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae"
-        },
-        {
-          "name": "low quality",
-          "url": "http://193.47.62.50/hls/FAFAFAAAQQ.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel5/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-5.flv?auth_key=3000001796394299-0-0-8e4932de9d86d56ca961f952dd1661cf",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-5/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "https://pull.niues.live/live/stream-380460_lhd.m3u8?auth_key=1796394910-0-0-bcf97bca909a31591ec7ccad167059ce",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://pull.niues.live/live/stream-527384_lhd.m3u8?auth_key=1796394910-0-0-db4cc5c67a56a14465174f6bff188022",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 5",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel5.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
-      "id": "3495",
-      "date": "04/12/2026",
-      "time": "9:15 PM",
-      "league": "Football | Saudi League",
-      "team1": "Al Ahli",
-      "team2": "Al Faysaly",
-      "logo1": "https://img.sofascore.com/api/v1/team/34469/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/56035/image",
-      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [
-        {
-          "name": "Server - 1",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.flv",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel6/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 2",
-          "url": "https://live2.streamhaulcdn.com/livecdn/channel-6.flv?auth_key=3000001796393956-0-0-34798ede865d3cbfd5f26ac4b583041c",
-          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-6/off-tvc?is_off_add=false",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 3",
-          "url": "http://193.47.62.50/hls/H666QQQQAAA.m3u8",
-          "referer": "http://www.fawanews.sc/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 4",
-          "url": "https://pull.niur.live/live/stream-459401_lhd.m3u8?txSecret=f40585b2efdc9623742510a3fe3ddc58&txTime=6b131666",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 5",
-          "url": "https://pull.niues.live/live/stream-622241_lhd.m3u8?auth_key=1796395030-0-0-162dad1023967b2278cfda13c9743c5d",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Server - 6",
-          "url": "https://live3979.zundrixmediapipeline.com/live/channel6.m3u8",
-          "referer": "",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        },
-        {
-          "name": "Tapmad - Aq",
-          "url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8",
-          "referer": "https://www.tapmad.com/",
-          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
-          "drm": ""
-        }
-      ],
-      "status": "LIVE"
-    },
-    {
       "id": "3722",
       "date": "04/12/2026",
       "time": "10:00 PM",
@@ -378,8 +241,30 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel17.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel17/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-17.flv?auth_key=3000001796401280-0-0-126c44f66187c2f45cc351c43ed64a1f",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-17/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/qaaaQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
     },
     {
       "id": "3489",
@@ -393,8 +278,30 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
+      "streams": [
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796401195-0-0-ea0b50f06e5b6d55df1788adb5c2f434",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/qaaa.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
     },
     {
       "id": "3496",
@@ -408,8 +315,93 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
       "isHot": false,
       "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
+      "streams": [
+        {
+          "name": "FOX DEPORTES FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811"
+        },
+        {
+          "name": "SportDigital FussBall",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "0ad4080cdff8c60b1233b22087f0b340:285f129c5eca01dd08a5d5a14ad801c8"
+        },
+        {
+          "name": "ARABIC HD",
+          "url": "https://ppromaxsimo.publicvm.com/my/444/index.m3u8",
+          "referer": "https://p.korax90.co/origin=https://p.korax90.co",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live1.quickscoreboardz.com/live/channel2.flv?wsSecret=02bfcd4e20df8ff166e9762eab1a78d7&wsABSTime=1796444372",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/7/link/channel2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-19.flv?auth_key=3000001796401178-0-0-d2b5bc6891978dad1b09d503618fd4e8",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel19/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 4",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-2.flv?auth_key=3000001796401179-0-0-7ed2b3b75f661d8bec9501546c13a523",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-2/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 5",
+          "url": "https://pull.niur.live/live/stream-9912140_lhd.m3u8?txSecret=4140c53117830c3d1613544bf7bd6afb&txTime=6b131486",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 6",
+          "url": "https://pull.niues.live/live/stream-9912141_lhd.m3u8?auth_key=1796394550-0-0-425809eadce5d285169ca2dc46c64c02",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 7",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel19.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 8",
+          "url": "https://pull.niur.live/live/stream-9912116_lhd.m3u8?txSecret=dbe05a99a11ed51c46190f5abeff70f1&txTime=6b131486",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 9",
+          "url": "http://193.47.62.41/hls/qaaaQQQ.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
     },
     {
       "id": "3541",
@@ -3513,6 +3505,426 @@
       "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
       "isHot": false,
       "visibility": "public",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3723",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Lyon",
+      "team2": "Union Saint-Gilloise",
+      "logo1": "https://img.sofascore.com/api/v1/team/1649/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4860/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3724",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Levski Sofia",
+      "team2": "Lillestrom",
+      "logo1": "https://img.sofascore.com/api/v1/team/3273/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/664/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3725",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Lech Poznan",
+      "team2": "Ferencvaros",
+      "logo1": "https://img.sofascore.com/api/v1/team/3121/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/1925/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3726",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Bournemouth",
+      "team2": "Viktoria Plzen",
+      "logo1": "https://img.sofascore.com/api/v1/team/60/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4502/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3727",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Salzburg",
+      "team2": "Sparta Praha",
+      "logo1": "https://img.sofascore.com/api/v1/team/2046/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2218/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3728",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Real Sociedad",
+      "team2": "Torreense",
+      "logo1": "https://img.sofascore.com/api/v1/team/2824/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/25787/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3729",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Benfica",
+      "team2": "OFI Crete",
+      "logo1": "https://img.sofascore.com/api/v1/team/3006/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3241/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3730",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "Leverkusen",
+      "team2": "Besiktas",
+      "logo1": "https://img.sofascore.com/api/v1/team/2681/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/3050/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3731",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Europa League",
+      "team1": "AC Milan",
+      "team2": "Sunderland",
+      "logo1": "https://img.sofascore.com/api/v1/team/2692/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/41/image",
+      "leagueLogo": "https://upload.wikimedia.org/wikipedia/en/thumb/f/f5/UEFA_Champions_League.svg/250px-UEFA_Champions_League.svg.png",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3732",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | League One",
+      "team1": "Leicester City",
+      "team2": "Sheffield Wed",
+      "logo1": "https://img.sofascore.com/api/v1/team/31/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/12/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:1.png/v2/Competitions/light/2",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3733",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "Mjällby AIF",
+      "team2": "Pafos FC",
+      "logo1": "https://img.sofascore.com/api/v1/team/1783/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/171626/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3734",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "KF Egnatia",
+      "team2": "FK Kauno Žalgiris",
+      "logo1": "https://img.sofascore.com/api/v1/team/264619/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/80741/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3735",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "STVV",
+      "team2": "Ajax",
+      "logo1": "https://img.sofascore.com/api/v1/team/2895/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2953/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3736",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "Hajduk Split",
+      "team2": "FC Nordsjælland",
+      "logo1": "https://img.sofascore.com/api/v1/team/2036/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/1292/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3737",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "Hearts",
+      "team2": "FK Borac Banja Luka",
+      "logo1": "https://img.sofascore.com/api/v1/team/2353/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/5235/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3738",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "FC Thun",
+      "team2": "Gent",
+      "logo1": "https://img.sofascore.com/api/v1/team/2454/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2903/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3739",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "Brighton",
+      "team2": "Monaco",
+      "logo1": "https://img.sofascore.com/api/v1/team/30/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/1653/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3740",
+      "date": "11/12/2026",
+      "time": "2:00 AM",
+      "league": "Football | UEFA Conference League",
+      "team1": "Aarhus",
+      "team2": "Twente",
+      "logo1": "https://img.sofascore.com/api/v1/team/1291/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2955/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:19.png/v6/Competitions/light/7685",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3747",
+      "date": "11/12/2026",
+      "time": "8:20 AM",
+      "league": "Cricket | ICC Test Championship",
+      "team1": "Australia",
+      "team2": "New Zealand",
+      "logo1": "https://img.sofascore.com/api/v1/team/187746/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/187755/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11189/image",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3748",
+      "date": "11/12/2026",
+      "time": "10:30 AM",
+      "league": "Cricket | ACC Women's U19 Asia Cup",
+      "team1": "Pakistan Women U19",
+      "team2": "Thailand Women U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/187754/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4730/image",
+      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3749",
+      "date": "11/12/2026",
+      "time": "3:00 PM",
+      "league": "Cricket | ACC Women's U19 Asia Cup",
+      "team1": "India Women U19",
+      "team2": "Indonesia Women U19",
+      "logo1": "https://img.sofascore.com/api/v1/team/187765/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/4829/image",
+      "leagueLogo": "https://images.slivcdn.com/videoasset_images/manage_file/1000030611/1796388374180418_ACC_Womens_U19_Asia_Cup_2026_GOB_Masthead_logo.png?h=368&w=368&q=high",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3743",
+      "date": "11/12/2026",
+      "time": "5:40 PM",
+      "league": "Football | Saudi League",
+      "team1": "Qadisiya",
+      "team2": "Al Fateh",
+      "logo1": "https://img.sofascore.com/api/v1/team/56027/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/56023/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3750",
+      "date": "11/12/2026",
+      "time": "8:30 PM",
+      "league": "Cricket | ILT20 2026",
+      "team1": "Sharjah Warriorz",
+      "team2": "MI Emirates",
+      "logo1": "https://cricketvectors.akamaized.net/Teams/M7.png",
+      "logo2": "https://cricketvectors.akamaized.net/Teams/M6.png",
+      "leagueLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPndYvPPmBJ0VOjTWw_WPRI9QHj-Av6FZOFe7IQ4K6rw&s=10",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3744",
+      "date": "11/12/2026",
+      "time": "8:50 PM",
+      "league": "Football | Saudi League",
+      "team1": "Al-Kholood",
+      "team2": "Al Hilal",
+      "logo1": "https://img.sofascore.com/api/v1/team/269199/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/21895/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3746",
+      "date": "11/12/2026",
+      "time": "11:00 PM",
+      "league": "Football | Super Lig",
+      "team1": "Corum FK",
+      "team2": "Amed SK",
+      "logo1": "https://img.sofascore.com/api/v1/team/77629/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/207011/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_64,h_64,c_limit,q_auto:eco,dpr_2,d_Countries:Round:12.png/v4/Competitions/light/78",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3741",
+      "date": "11/12/2026",
+      "time": "11:30 PM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Magdeburg",
+      "team2": "Nurnberg",
+      "logo1": "https://img.sofascore.com/api/v1/team/2591/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2523/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3742",
+      "date": "11/12/2026",
+      "time": "11:30 PM",
+      "league": "Football | Bundesliga 2",
+      "team1": "Arminia",
+      "team2": "FC Kaiserslautern",
+      "logo1": "https://img.sofascore.com/api/v1/team/2540/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/2675/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:4.png/v1/Competitions/light/26",
+      "isHot": false,
+      "visibility": "unpublic",
+      "streams": [],
+      "status": "ENDED"
+    },
+    {
+      "id": "3745",
+      "date": "11/12/2026",
+      "time": "11:30 PM",
+      "league": "Football | Saudi League",
+      "team1": "Al Ittihad",
+      "team2": "Al Ahli",
+      "logo1": "https://img.sofascore.com/api/v1/team/34315/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/34469/image",
+      "leagueLogo": "https://imagecache.365scores.com/image/upload/f_png,w_24,h_24,c_limit,q_auto:eco,dpr_2,d_Countries:Round:122.png/v9/Competitions/light/649",
+      "isHot": false,
+      "visibility": "unpublic",
       "streams": [],
       "status": "ENDED"
     }
