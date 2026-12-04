@@ -1,9 +1,60 @@
 {
-  "last_updated": "04 Dec 2026, 05:10:18 PM BST",
-  "last_updated_iso": "2026-12-04T11:10:18.025Z",
+  "last_updated": "04 Dec 2026, 05:20:21 PM BST",
+  "last_updated_iso": "2026-12-04T11:20:21.562Z",
   "total_events": 222,
-  "live_match": 1,
+  "live_match": 2,
   "events": [
+    {
+      "id": "3490",
+      "date": "04/12/2026",
+      "time": "5:30 PM",
+      "league": "Football | Indian Super League",
+      "team1": "Odisha",
+      "team2": "Bengaluru FC",
+      "logo1": "https://img.sofascore.com/api/v1/team/174592/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/118670/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "sonyliv - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "name": "sonyliv - alt",
+          "url": "https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/vpomj28ors/out/v1/e14583fcca034a7aa4049c024cbeb00b/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "4db609bd3dfc8a248b89025e67593861:a337dd413d59c4e7e85f1ce944609708"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel8.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-8.flv?auth_key=3000001796379949-0-0-e89ad8fb556dcff0b73c742f1a8245b8",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-8/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 3",
+          "url": "http://193.47.62.41/hls/JJ777AA.m3u8",
+          "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
     {
       "id": "3504",
       "date": "04/12/2026",
@@ -65,24 +116,23 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
+        },
+        {
+          "name": "willow - aq",
+          "url": "https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a"
+        },
+        {
+          "name": "willow - alt",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/kyviiznwbf/out/v1/a91cb57f7de9467d8e91aecaa3140f8a/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a"
         }
       ],
       "status": "LIVE"
-    },
-    {
-      "id": "3490",
-      "date": "04/12/2026",
-      "time": "5:30 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Odisha",
-      "team2": "Bengaluru FC",
-      "logo1": "https://img.sofascore.com/api/v1/team/174592/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/118670/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
     },
     {
       "id": "3493",
