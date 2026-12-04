@@ -1,6 +1,6 @@
 {
-  "last_updated": "04 Dec 2026, 05:20:21 PM BST",
-  "last_updated_iso": "2026-12-04T11:20:21.562Z",
+  "last_updated": "04 Dec 2026, 05:30:24 PM BST",
+  "last_updated_iso": "2026-12-04T11:30:24.825Z",
   "total_events": 222,
   "live_match": 2,
   "events": [
@@ -130,6 +130,13 @@
           "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": "18923ed9e05486fd7eb501f0e549031f:0f6df1d7484875048f2b1f94cb42d15a"
+        },
+        {
+          "name": "t sports hd",
+          "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
         }
       ],
       "status": "LIVE"
