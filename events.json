@@ -1,6 +1,6 @@
 {
-  "last_updated": "04 Dec 2026, 08:10:20 PM BST",
-  "last_updated_iso": "2026-12-04T14:10:20.997Z",
+  "last_updated": "04 Dec 2026, 08:20:17 PM BST",
+  "last_updated_iso": "2026-12-04T14:20:17.525Z",
   "total_events": 221,
   "live_match": 7,
   "events": [
@@ -645,11 +645,11 @@
       "id": "3558",
       "date": "05/12/2026",
       "time": "2:20 PM",
-      "league": "Cricket | Women's Big Bash League",
+      "league": "Cricket | Women's Big Bash League (Final)",
       "team1": "Sydney Sixers Women",
-      "team2": "TBC",
+      "team2": "Perth Scorchers Women",
       "logo1": "https://img.sofascore.com/api/v1/team/274883/image",
-      "logo2": "",
+      "logo2": "https://img.sofascore.com/api/v1/team/274890/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/11163/image",
       "isHot": false,
       "visibility": "public",
