@@ -1,8 +1,8 @@
 {
-  "last_updated": "05 Dec 2026, 07:20:18 PM BST",
-  "last_updated_iso": "2026-12-05T13:20:18.140Z",
+  "last_updated": "05 Dec 2026, 07:30:27 PM BST",
+  "last_updated_iso": "2026-12-05T13:30:27.643Z",
   "total_events": 296,
-  "live_match": 14,
+  "live_match": 15,
   "events": [
     {
       "id": "1",
@@ -768,21 +768,6 @@
       "status": "LIVE"
     },
     {
-      "id": "3537",
-      "date": "05/12/2026",
-      "time": "8:00 PM",
-      "league": "Football | Indian Super League",
-      "team1": "Inter Kashi",
-      "team2": "Mohun Bagan",
-      "logo1": "https://img.sofascore.com/api/v1/team/494686/image",
-      "logo2": "https://img.sofascore.com/api/v1/team/370834/image",
-      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
-      "isHot": false,
-      "visibility": "public",
-      "streams": [],
-      "status": "ENDED"
-    },
-    {
       "id": "3539",
       "date": "05/12/2026",
       "time": "8:00 PM",
@@ -792,6 +777,50 @@
       "logo1": "https://img.sofascore.com/api/v1/team/2729/image",
       "logo2": "https://img.sofascore.com/api/v1/team/2704/image",
       "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/23/image",
+      "isHot": false,
+      "visibility": "public",
+      "streams": [
+        {
+          "name": "BEIN SPORTS FHD",
+          "url": "https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e"
+        },
+        {
+          "name": "SPORT1 CZ FHD",
+          "url": "https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": "11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d"
+        },
+        {
+          "name": "Server - 1",
+          "url": "https://live3979.zundrixmediapipeline.com/live/channel13.flv",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/8/link/channel13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "Server - 2",
+          "url": "https://live2.streamhaulcdn.com/livecdn/channel-13.flv?auth_key=3000001796473397-0-0-80a0a2ed1fed1d745fa280444629ce1e",
+          "referer": "https://xlz.domainkqt.cc/ajax/chanel/type/5/link/channel-13/off-tvc?is_off_add=false",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        }
+      ],
+      "status": "LIVE"
+    },
+    {
+      "id": "3537",
+      "date": "05/12/2026",
+      "time": "8:00 PM",
+      "league": "Football | Indian Super League",
+      "team1": "Inter Kashi",
+      "team2": "Mohun Bagan",
+      "logo1": "https://img.sofascore.com/api/v1/team/494686/image",
+      "logo2": "https://img.sofascore.com/api/v1/team/370834/image",
+      "leagueLogo": "https://img.sofascore.com/api/v1/unique-tournament/1900/image",
       "isHot": false,
       "visibility": "public",
       "streams": [],
