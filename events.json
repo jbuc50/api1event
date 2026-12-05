@@ -1,6 +1,6 @@
 {
-  "last_updated": "05 Dec 2026, 09:20:17 PM BST",
-  "last_updated_iso": "2026-12-05T15:20:17.519Z",
+  "last_updated": "05 Dec 2026, 09:30:22 PM BST",
+  "last_updated_iso": "2026-12-05T15:30:22.621Z",
   "total_events": 282,
   "live_match": 24,
   "events": [
@@ -861,6 +861,20 @@
           "name": "low quality",
           "url": "http://193.47.62.59/hls/tkkkAAA.m3u8",
           "referer": "http://www.fawanews.sc/",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fancode - (BD 1080p)",
+          "url": "https://bd-mc-flive.fancode.com/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/1080p.m3u8?hdntl=Expires=1796570497~_GO=Generated~acl=/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/*~SessionID=1890000065807_fc-web_7631730a-62ad-44~Signature=AQRTCX4Ob4gIH3AXq6vgdCyro4M3shyBHc_gPBrFiQc37EDsCa1AyzcT_X_tLqRPY7UVkPRKOR1zBTnrYjSy2dA5RhMP",
+          "referer": "",
+          "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
+          "drm": ""
+        },
+        {
+          "name": "fancode - (BD 720p)",
+          "url": "https://bd-mc-flive.fancode.com/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/720p.m3u8?hdntl=Expires=1796570497~_GO=Generated~acl=/mumbai/4250022_english_hls_a6a3148a6f97118_1ta-di_h264/*~SessionID=1890000065807_fc-web_7631730a-62ad-44~Signature=AQRTCX4Ob4gIH3AXq6vgdCyro4M3shyBHc_gPBrFiQc37EDsCa1AyzcT_X_tLqRPY7UVkPRKOR1zBTnrYjSy2dA5RhMP",
+          "referer": "",
           "userAgent": "Mozilla/5.0 (Linux; Android 10; SM-G975F) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/119.0.0.0 Mobile Safari/537.36",
           "drm": ""
         }
